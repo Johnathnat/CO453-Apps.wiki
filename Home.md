@@ -5,7 +5,7 @@
 Week | Week Begin | Videos | Subject | App Start | App End
 -- | -- | -- | -- | -- | --
 01 | 30 Jan | 01 | PPT-01: C# Input, Output & Arithmetic | App01:DistanceConverter |  
-02 | 06 Feb | 02 | PPT-02: Refactoring & Selection | App01 |  
+02 | 06 Feb | 02 | PPT-02: Refactoring & Selection | [App 01](https://github.com/Johnathnat/CO453-Apps/wiki/App-01) |  
 03 | 13 Feb | MVC | ASP.NET Core MVC | App02: BMI Calculator, App01 |  
 04 | 20 Feb | 03 | PPT-03: Repetition & Arrays | App01, App02 |  
 05 | 27 Feb | 04 | PPT-04: Test Driven Development | App03: Student Marks | End App01, End App02
