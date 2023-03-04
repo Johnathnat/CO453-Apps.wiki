@@ -1,6 +1,6 @@
 # App01: Distance Converter
 ## Description
-The distance converter is a Java program that allows you to convert distance between three units of measurement - meters, feet, and miles. The program prompts the user to select the unit they want to convert from and the unit they want to convert to. Then, the user inputs the distance in the selected unit, and the program converts it to the desired unit of measurement.
+This is a distance converter. It is a Java program that allows you to convert distance between three units of measurement - meters, feet, and miles. The program prompts the user to select the unit they want to convert from and the unit they want to convert to. Then, the user inputs the distance in the selected unit, and the program converts it to the desired unit of measurement.
 
 The program includes methods to convert between each pair of units, using appropriate conversion factors. Additionally, the program uses input validation to ensure that the user enters a valid distance and handles invalid input by prompting the user to enter a valid distance.
 
