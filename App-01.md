@@ -67,7 +67,6 @@ Screen shots showing that the outstanding features are working
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Test all 6](https://user-images.githubusercontent.com/114746425/222923535-37aaea1f-b29d-4ae4-8ace-21723771867b.png)
 
 
 
@@ -81,17 +80,20 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 | 5.0 meters = 16.40 feet | met expectation |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 | 16.40 feet = 5.00 meters | met expectation |
 
+### Valid Black Box Screenshots
+![Test all 6](https://user-images.githubusercontent.com/114746425/222923535-37aaea1f-b29d-4ae4-8ace-21723771867b.png)
+
+
 ### Invalid Black Box
-
-![Test all 4](https://user-images.githubusercontent.com/114746425/222923913-c298d2a4-15e5-4807-ad83-2ac19df8273d.png)
-
-
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Invalid input. Please enter a valid number. & code repeated | acted as expected |
 | 02 | Invalid distance | miles = -50 | Error Message & repeat | Distance cannot be negative. Please enter a positive number. & code repeated | acted as expected |
 | 03 | Invalid unit choice | choice = 55 | Error Message & repeat | Input cannot be more than 3. Please enter a valid input: & code repeated | acted as expected |
 | 04 | Invalid unit choice | choice = -2 | Error Message & repeat | Input cannot be negative. Please enter a valid input: & code repeated | acted as expected |
+
+### Invalid Black Box Screen shots
+![Test all 4](https://user-images.githubusercontent.com/114746425/222923913-c298d2a4-15e5-4807-ad83-2ac19df8273d.png)
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
