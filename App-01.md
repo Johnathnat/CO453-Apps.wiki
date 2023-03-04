@@ -54,11 +54,12 @@ One Sample Conversion with valid data
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
-![Broke test](https://user-images.githubusercontent.com/114746425/222919218-589f7830-b590-4a9c-b6fe-4f5545d06e91.png)
-
-### Screen Shot 3
+![Broke test (2)](https://user-images.githubusercontent.com/114746425/222919593-802c3d40-19ef-4d26-b646-bcdb0356c097.jpg)
+### Screen Shot 3 
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+![Broke test](https://user-images.githubusercontent.com/114746425/222919218-589f7830-b590-4a9c-b6fe-4f5545d06e91.png)
+
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
@@ -66,31 +67,36 @@ Screen shots showing that the outstanding features are working
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Test all 6](https://user-images.githubusercontent.com/114746425/222923535-37aaea1f-b29d-4ae4-8ace-21723771867b.png)
 
-*This screen shot needs replacing by the students own unit testing*
+
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 5.0 miles = 26400.00 feet | met expectation |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 26400.00 feet = 5.00 miles | met expectation |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 5.0 miles = 8046.72 meters | met expectation |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 8046.72 meters = 5.00 miles | met expectation |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 5.0 meters = 16.40 feet | met expectation |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 16.40 feet = 5.00 meters | met expectation |
 
 ### Invalid Black Box
+
+![Test all 4](https://user-images.githubusercontent.com/114746425/222923913-c298d2a4-15e5-4807-ad83-2ac19df8273d.png)
+
+
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Invalid input. Please enter a valid number. & code repeated | acted as expected |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Distance cannot be negative. Please enter a positive number. & code repeated | acted as expected |
+| 03 | Invalid unit choice | choice = 55 | Error Message & repeat | Input cannot be more than 3. Please enter a valid input: & code repeated | acted as expected |
+| 04 | Invalid unit choice | choice = -2 | Error Message & repeat | Input cannot be negative. Please enter a valid input: & code repeated | acted as expected |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement: It could have a more user friendly interface for choosing the from and to units.
+2. Improvement: It could be in C# but I had a lot of issues with my VSC so I did it in java.
+3. Extension: Be able to choose more units other than Feet, meters & miles. Kilometres and yards for example.
+4. limitation: You can't enter the measurement and cycle through the options witch I would have liked to do.
+5. Extension: Have it on a mobile application with graphics.
