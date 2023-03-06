@@ -94,8 +94,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 04 | Invalid Height Imperial | height = 6 14 | Incorrect try again | Invalid height. Please enter positive numbers for feet and inches less than 12. & code repeated | worked as expected |
 | 05 | Invalid Weight Metric | weight = 97Kg  | Incorrect try again | Invalid input. Please enter a number. & code repeated | worked as expected |
 | 06 | Invalid Height Metric | height = -2.00 | Incorrect try again | Invalid height. Please enter a positive number. & code repeated | worked as expected |
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
