@@ -66,23 +66,23 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Correct Choice 1 | 1 | code progressed | code progressed |  |
-| 02 | Underweight min | weight = 90Lb, height = 6' 4" | BMI = 12 | Your BMI is 10.95 | Not very accurate |
-| 03 | Underweight max | weight = 145Lb, height = 6' 4" | BMI = 18 | Your BMI is 17.65 | Not very accurate |
-| 04 | Normal min | weight = 150Lb, height = 6' 4" | BMI = 18.5 | Your BMI is 18.26 | 0.24 off |
-| 05 | Normal max | weight = 195Lb, height = 6' 4" | BMI = 24 | Your BMI is 23.73 | Off by 0.27|
-| 06 | Overweight min | weight = 200Lb, height = 6' 4" | BMI = 25 | Your BMI is 24.34 | Off by 0.66 |
-| 07 | Overweight max | weight = 240Lb, height = 6' 4" | BMI = 29 | Your BMI is 29.21 | over by 0.21 |
-| 08 | Obese min | weight = 245Lb, height = 6' 4" | BMI = 30 | Your BMI is 29.82 | off by 0.17 |
-| 09 | Obese max | weight = 300Lb, height = 6' 4" | BMI = 40 | Your BMI is 36.51 | off by 4.49 |
+| 02 | Underweight min | weight = 90Lb, height = 6' 4" | BMI = 12 | Your BMI is 10.95 | 1.05 under |
+| 03 | Underweight max | weight = 145Lb, height = 6' 4" | BMI = 18 | Your BMI is 17.65 | 0.35 under |
+| 04 | Normal min | weight = 150Lb, height = 6' 4" | BMI = 18.5 | Your BMI is 18.26 | 0.24 under |
+| 05 | Normal max | weight = 195Lb, height = 6' 4" | BMI = 24 | Your BMI is 23.73 | 0.27 under |
+| 06 | Overweight min | weight = 200Lb, height = 6' 4" | BMI = 25 | Your BMI is 24.34 | 0.66 under |
+| 07 | Overweight max | weight = 240Lb, height = 6' 4" | BMI = 29 | Your BMI is 29.21 | 0.21 over |
+| 08 | Obese min | weight = 245Lb, height = 6' 4" | BMI = 30 | Your BMI is 29.82 | 0.17 under |
+| 09 | Obese max | weight = 300Lb, height = 6' 4" | BMI = 40 | Your BMI is 36.51 | 4.49 under |
 | 10 | Correct Choice 2 | 2 | code progressed | code progressed |  |
 | 11 | Underweight min | weight = 45.5kg, height = 1.93m | BMI = 12 | Your BMI is 12.22 | 0.22 over |
 | 12 | Underweight max | weight = 68.2kg, height = 1.93m | BMI = 18 | Your BMI is 18.31 | 0.69 over |
-| 13 | Normal min | weight = 70.5kg, height = 1.93m | BMI = 18.5 | Your BMI is 18.93 | 0.43 off |
-| 14 | Normal max | weight = 90.9kg, height = 1.93m | BMI = 24 | Your BMI is 24.40 | Over by 0.40|
-| 15 | Overweight min | weight = 93.2kg, height = 1.93m | BMI = 25 | Your BMI is 25.02 | over by 0.02 |
-| 16 | Overweight max | weight = 110kg, height = 1.93m | BMI = 29 | Your BMI is 29.53 | over by 0.53 |
-| 17 | Obese min | weight = 112kg, height = 1.93m | BMI = 30 | Your BMI is 30.07 | off by 0.07 |
-| 18 | Obese max | weight = 150kg, height = 1.93m | BMI = 40 | Your BMI is 40.27 | off by 0.27 |
+| 13 | Normal min | weight = 70.5kg, height = 1.93m | BMI = 18.5 | Your BMI is 18.93 | 0.43 over |
+| 14 | Normal max | weight = 90.9kg, height = 1.93m | BMI = 24 | Your BMI is 24.40 | 0.40 over |
+| 15 | Overweight min | weight = 93.2kg, height = 1.93m | BMI = 25 | Your BMI is 25.02 | 0.02 over |
+| 16 | Overweight max | weight = 110kg, height = 1.93m | BMI = 29 | Your BMI is 29.53 | 0.53 over |
+| 17 | Obese min | weight = 112kg, height = 1.93m | BMI = 30 | Your BMI is 30.07 | 0.07 over |
+| 18 | Obese max | weight = 150kg, height = 1.93m | BMI = 40 | Your BMI is 40.27 | 0.27 over |
 
 
 ### Invalid Black Box
