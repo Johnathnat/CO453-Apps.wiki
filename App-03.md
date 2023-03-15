@@ -27,19 +27,33 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram
 *to be inserted by the student*
 ### UML: Class Diagram 
-*to be inserted by the student*
+![image](https://user-images.githubusercontent.com/114746425/225355169-7316302c-3997-4eb9-b24f-4096a6fd5d0e.png)
+![image](https://user-images.githubusercontent.com/114746425/225355347-f5773c89-8dbe-4a1c-87e0-a1debd407c8e.png)
 ## Testing
 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![image](https://user-images.githubusercontent.com/114746425/225462749-d4d35db4-ae23-4ba7-81e4-a7a810f6b871.png)
+![image](https://user-images.githubusercontent.com/114746425/225462769-f1053ade-8c48-4ec6-902b-9efee2860e82.png)
 
-### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+
+### Results of Testing
+#valid testing
  Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Correct Choice 1 | 1 | code progressed | code progressed |  |
+| 01 | Normal | Student name = John, Grade = 76| code progressed | code progressed |  |
+| 02 | Normal 10 students | Student names x10, Grades = 0-100| output table lowest, highest & mean scored | code progressed |  |
+| 03 | Normal 20 students | Student names x20, Grades = 0-100| output table lowest, highest & mean score |  |  |
+
+#Invalid testing
+ Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Incorrect input | Student name = John, Grades = seventy| error try again | Please enter a valid integer:  |  |
+| 02 | incorrect calculation | Student names x10, Grades = 0| mean=0, highest score= 0 lowest score= 0 | Mean mark of the group: 0.0, Student with highest mark: a (0), Student with lowest mark: a (0) | it then sorts the students alphabetically when deciding highest and lowest |
+| 03 | incorrect calculation | Student names x10, Grades = 100| mean=100, highest score= 100 lowest score= 100 | Mean mark of the group: 100.0, Student with highest mark: a (100), Student with lowest mark: a (100) | it then sorts the students alphabetically when deciding highest and lowest |
+
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
