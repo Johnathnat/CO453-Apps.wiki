@@ -43,8 +43,17 @@ The first version of this application will allow a tutor to enter a single mark 
  Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Normal | Student name = John, Grade = 76| code progressed | code progressed |  |
-| 02 | Normal 10 students | Student names x10, Grades = 0-100| output table lowest, highest & mean scored | code progressed |  |
-| 03 | Normal 20 students | Student names x20, Grades = 0-100| output table lowest, highest & mean score |  |  |
+| 02 | First class Max| Student name = Max FC, Grade = 100| output First Class | Max FC  A  20.0%  First Class |  |
+| 03 | First class Min| Student name = Min FC, Grade = 70| output First Class | Min FC  A  20.0%  First Class |  |
+| 04 | Upper second class Max | Student name = Max USC, Grade = 69| output Upper Second Class | Max USC  B  20.0%  Upper Second Class |  |
+| 05 | Upper second class Min | Student name = Min USC, Grade = 60| output Upper Second Class | Min USC  B  20.0%  Upper Second Class |  |
+| 06 | Lower second class Max | Student name = Max LSC, Grade = 59| output Lower Second Class | Max LSC  C  20.0%  Lower Second Class |  |
+| 07 | Lower second class Min | Student name = Min LSC, Grade = 50| output Lower Second Class | Min LSC  C  20.0%  Lower Second Class |  |
+| 08 | Third Class Max | Student name = Max TC, Grade = 49| output Lower Second Class | Max TC  D  20.0%  Third Class |  |
+| 09 | Third Class Min | Student name = Min TC, Grade = 40| output Lower Second Class | Min TC  D  20.0%  Third Class |  |
+| 10 | Fail Max | Student name = Max Fail, Grade = 39| output Fail | Max Fail  F  20.0%  Fail|  |
+| 11 | Fail Min | Student name = Min Fail, Grade = 0| output Fail | Min Fail  F  20.0%  Fail |  |
+
 
 #Invalid testing
  Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
