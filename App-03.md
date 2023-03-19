@@ -53,7 +53,6 @@ The first version of this application will allow a tutor to enter a single mark 
 | 09 | Third Class Min | Max Mark = 100, Student name = Min TC, Grade = 40| output Lower Second Class | Min TC  D  20.0%  Third Class |  |
 | 10 | Fail Max | Max Mark = 100, Student name = Max Fail, Grade = 39| output Fail | Max Fail  F  20.0%  Fail|  |
 | 11 | Fail Min | Max Mark = 100, Student name = Min Fail, Grade = 0| output Fail | Min Fail  F  20.0%  Fail |  |
-
 | 12 | First class Max| Max Mark = 30, Student name = Max FC, Grade = 30| output First Class | Max FC  A  20.0%  First Class |  |
 | 13 | First class Min| Max Mark = 30, Student name = Min FC, Grade = 21| output First Class | Min FC  A  20.0%  First Class |  |
 | 14 | Upper second class Max | Max Mark = 30, Student name = Max USC, Grade = 20| output Upper Second Class | Max USC  B  20.0%  Upper Second Class |  |
