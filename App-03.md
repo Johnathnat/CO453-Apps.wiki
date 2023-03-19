@@ -74,6 +74,7 @@ The first version of this application will allow a tutor to enter a single mark 
 | 04 | Incorrect input | maximum score = -100 | error try again | Please enter a valid integer:  |  |
 | 05 | Incorrect input | Student name = John, Grades = seventy| error try again | Please enter a valid integer:  |  |
 | 06 | Incorrect input | Student name = John, Grades = -6| error try again | Please enter a valid integer:  |  |
+| 06 | Incorrect input | maximum score = 100 Student name = John, Grades = 120| error try again | Please enter an integer no higher than100  |  |
 | 07 | incorrect calculation | Student names x10, Grades = 0| mean=0, highest score= 0 lowest score= 0 | Mean mark of the group: 0.0, Student with highest mark: a (0), Student with lowest mark: a (0) | it then sorts the students alphabetically when deciding highest and lowest |
 | 08 | incorrect calculation | Student names x10, Grades = 100| mean=100, highest score= 100 lowest score= 100 | Mean mark of the group: 100.0, Student with highest mark: a (100), Student with lowest mark: a (100) | it then sorts the students alphabetically when deciding highest and lowest |
 
