@@ -35,7 +35,7 @@ The first version of this application will allow a tutor to enter a single mark 
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
 ![image](https://user-images.githubusercontent.com/114746425/225462749-d4d35db4-ae23-4ba7-81e4-a7a810f6b871.png)
-![image](https://user-images.githubusercontent.com/114746425/225462769-f1053ade-8c48-4ec6-902b-9efee2860e82.png)
+![image](https://user-images.githubusercontent.com/114746425/226198432-4eaefdcc-4017-4d9f-b49f-b02a22dd1907.png)
 
 
 ### Results of Testing
