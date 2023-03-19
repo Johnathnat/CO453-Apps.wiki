@@ -69,5 +69,5 @@ The first version of this application will allow a tutor to enter a single mark 
 1. Extension: A Mobile phone version of the App which can save, open and edit the student and their marks
 2. Improvement: Have a more user friendly UI like a webpage or mobile app
 3. limitation: Can only display data as text it would be better with graphics
-4. Improvement: Have gaps between the students when entering data so it is easier to read
+4. Improvement: Being able to list the results alphabetically by student name or by grade (high to low)
 5. Extension: being able to change what the score is out of for example maximum marks could be 200 or 80
